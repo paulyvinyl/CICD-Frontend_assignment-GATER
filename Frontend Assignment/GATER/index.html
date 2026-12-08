@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GATER — Getting America To Eat Right</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="site-name">GATER</p>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#recipes" class="nav-link">Recipes</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1 class="hero-heading">GATER</h1>
+      <img
+        src="images/GATER_Mascot.PNG"
+        alt="Illustrated green alligator mascot wearing black glasses and a white lab coat while holding a clipboard"
+        class="hero-mascot"
+      >
+      <p class="hero-intro">
+        GATER stands for Getting America To Eat Right, and it’s my project to help people move away from the Standard American Diet and improve their metabolic health with real food.
+      </p>
+      <button type="button" id="say-hello-btn" class="hero-button">Say hello</button>
+      <p id="welcome-message" class="welcome-message" aria-live="polite"></p>
+    </section>
+
+    <section id="recipes" class="recipes-section">
+      <h2 class="section-heading">Recipes</h2>
+
+      <div class="recipes-grid">
+        <article id="recipe-meatza" class="recipe-card">
+          <h3 class="recipe-title">The Ultimate Meatza</h3>
+          <p class="recipe-description">
+            A pizza without the dough, featuring a homemade Italian sausage-seasoned ground beef crust, generous layers of whole milk mozzarella, mushrooms, black olives, and pepperoni. The crust is firm enough to pick up and eat like a traditional pizza — no New York fold necessary.
+          </p>
+          <img
+            src="images/Meatza_peperoni_01.jpeg"
+            alt="Baked pepperoni Meatza with melted mozzarella, sliced black olives, and chopped mushrooms on a round metal pizza tray"
+            class="recipe-image"
+          >
+          <button
+            type="button"
+            id="show-meatza-btn"
+            class="show-recipe-btn"
+            aria-controls="meatza-details"
+          >
+            Show recipe
+          </button>
+
+          <div id="meatza-details" class="recipe-details">
+            <section class="recipe-ingredients" aria-labelledby="meatza-ingredients-heading">
+              <h4 id="meatza-ingredients-heading">Ingredients</h4>
+
+              <h5>Meatza Crust</h5>
+              <ul>
+                <li>2 lb ground beef, preferably 93% lean</li>
+              </ul>
+
+              <h5>No-BS Pizza Sausage Spice Mix</h5>
+              <p>Makes enough for the 2 lb Meatza crust plus extra for the dipping sauce.</p>
+              <ul>
+                <li>4½ tsp salt</li>
+                <li>4½ tsp crushed fennel seed</li>
+                <li>3 tsp garlic powder</li>
+                <li>1½ tsp black pepper</li>
+                <li>1½ tsp smoked paprika</li>
+                <li>¾–1½ tsp red pepper flakes, depending on desired heat</li>
+                <li>1½ tsp oregano or Italian seasoning</li>
+                <li>¾ tsp onion powder or granulated onion (optional)</li>
+                <li>1½ tbsp dried minced onion (optional — my secret weapon)</li>
+              </ul>
+
+              <h5>Pizza Toppings</h5>
+              <ul>
+                <li>Pizza sauce — preferably Yo Mama's</li>
+                <li>1 lb whole milk, low-moisture mozzarella, coarsely grated</li>
+                <li>Chopped mushrooms</li>
+                <li>Sliced black olives</li>
+                <li>Sliced pepperoni</li>
+              </ul>
+
+              <h5>Buttery Pizza Dipping Sauce</h5>
+              <ul>
+                <li>4 tbsp butter</li>
+                <li>5–6 tbsp sour cream</li>
+                <li>4 tbsp pizza sauce</li>
+                <li>2 tsp pizza sausage spice mix</li>
+              </ul>
+            </section>
+
+            <section class="recipe-timing" aria-labelledby="meatza-timing-heading">
+              <h4 id="meatza-timing-heading">Cooking Temperature and Time</h4>
+              <ul>
+                <li>Initial crust bake: 475°F for 10 minutes</li>
+                <li>Flip and dry phase: 475°F for 8 minutes</li>
+                <li>Topped pizza bake: 475°F for 8–12 minutes</li>
+                <li>Optional broil: Broil for 2–3 minutes</li>
+              </ul>
+            </section>
+
+            <section class="recipe-directions" aria-labelledby="meatza-directions-heading">
+              <h4 id="meatza-directions-heading">Directions</h4>
+              <ol>
+                <li>
+                  <strong>Prepare the dipping sauce:</strong> Soften or gently melt the butter and combine it with the sour cream, pizza sauce, and sausage spice mix. Mix until combined and refrigerate while preparing the Meatza. This gives the seasonings time to hydrate and the flavors time to develop.
+                </li>
+                <li>
+                  <strong>Prepare the pizza tray:</strong> Lightly mist the solid pizza tray with water or flick a few droplets of water onto its surface. Cover the tray with two overlapping sheets of aluminum foil. Smooth the foil against the damp tray to help it stay in place and simplify cleanup. The mesh pizza screen sits above the solid tray, allowing rendered fat to drain away from the crust.
+                </li>
+                <li>
+                  <strong>Prepare the pizza sausage meat:</strong> Combine all the sausage seasoning ingredients. Divide the spice mixture into three equal portions. Reserve one portion for the dipping sauce and future use, and add the remaining two portions to the 2 lb of ground beef. Knead the meat and seasoning together in a large mixing bowl for a few minutes, similar to kneading dough or preparing koobideh. Continue until the meat develops a slightly tacky, cohesive texture.
+                </li>
+                <li>
+                  <strong>Shape and dock the crust:</strong> Place parchment paper over the solid pizza tray and press the meat mixture into a large, thin, circular crust. Use the 16-inch tray as a shaping guide. Form a slight raised rim around the perimeter and dock the surface with your knuckles, similar to docking traditional pizza dough. Place the mesh pizza screen over the shaped meat, carefully flip the assembly, and peel away the parchment paper. Position the mesh screen above the foil-lined solid tray.
+                </li>
+                <li>
+                  <strong>Initial crust bake:</strong> Bake at 475°F for 10 minutes. Remove the crust from the oven and carefully manage the accumulated rendered fat. Blot the surface with paper towels to remove excess grease. Flip the crust and blot the opposite side.
+                </li>
+                <li>
+                  <strong>Flip and dry phase:</strong> Return the crust to the oven at 475°F for another 8 minutes. Remove it, blot away any remaining surface grease, and allow it to cool before adding the toppings. The desired crust texture is dry, firm, cohesive, and still meaty — not brittle or excessively crisp.
+                </li>
+                <li>
+                  <strong>Assemble the Meatza:</strong> Apply a light, even layer of pizza sauce. Layer the toppings in the following order:
+                  <ol>
+                    <li>Slightly more than half of the mozzarella.</li>
+                    <li>Chopped mushrooms.</li>
+                    <li>Sliced black olives.</li>
+                    <li>Slightly more than one-quarter of the mozzarella to help bind the toppings.</li>
+                    <li>Sliced pepperoni.</li>
+                    <li>A light sprinkling of the remaining mozzarella for additional browning.</li>
+                  </ol>
+                  This layered cheese technique helps anchor the toppings while allowing the pepperoni and exposed cheese to brown.
+                </li>
+                <li>
+                  <strong>Bake the Meatza:</strong> Return the assembled Meatza to the oven at 475°F for 8–12 minutes, until the cheese is melted and bubbling. Ensure the ground beef reaches an internal temperature of 160°F.
+                </li>
+                <li>
+                  <strong>Optional broil:</strong> Broil for 2–3 minutes to develop golden-brown cheese, roasted toppings, and crisped pepperoni. Watch continuously to prevent burning.
+                </li>
+                <li>
+                  <strong>Serve:</strong> Allow the finished Meatza to rest before slicing. Serve with the buttery pizza dipping sauce.
+                </li>
+              </ol>
+            </section>
+          </div>
+        </article>
+
+        <article id="recipe-wings" class="recipe-card">
+          <h3 class="recipe-title">Crispy Oven-Baked Wings with Creamy Buffalo Dip</h3>
+          <p class="recipe-description">
+            Golden, crispy chicken wings with tender, juicy meat, served with a rich, tangy, creamy Buffalo dipping sauce on the side to preserve their crispy skin.
+          </p>
+          <img
+            src="images/Crispy_wings.png"
+            alt="Golden, crispy oven-baked chicken wings arranged on a wire rack over a metal baking sheet"
+            class="recipe-image"
+          >
+          <button
+            type="button"
+            id="show-wings-btn"
+            class="show-recipe-btn"
+            aria-controls="wings-details"
+          >
+            Show recipe
+          </button>
+
+          <div id="wings-details" class="recipe-details">
+            <section class="recipe-ingredients" aria-labelledby="wings-ingredients-heading">
+              <h4 id="wings-ingredients-heading">Ingredients</h4>
+
+              <h5>Chicken Wings</h5>
+              <ul>
+                <li>1–2 lbs raw chicken wings</li>
+                <li>Salt</li>
+                <li>Black pepper</li>
+              </ul>
+
+              <h5>Creamy Buffalo Dipping Sauce</h5>
+              <ul>
+                <li>2 tbsp butter</li>
+                <li>¼ cup sour cream</li>
+                <li>2 tbsp Frank’s RedHot Original Hot Sauce</li>
+                <li>Splash of apple cider vinegar</li>
+                <li>Dried chopped onions</li>
+                <li>A little garlic powder</li>
+                <li>¼–½ tsp salt, or to taste</li>
+                <li>Black pepper</li>
+              </ul>
+            </section>
+
+            <section class="recipe-timing" aria-labelledby="wings-timing-heading">
+              <h4 id="wings-timing-heading">Cooking Temperature and Time</h4>
+              <ul>
+                <li>Oven temperature: 425°F</li>
+                <li>Cooking time: 40–50 minutes, or until golden and crispy</li>
+              </ul>
+            </section>
+
+            <section class="recipe-directions" aria-labelledby="wings-directions-heading">
+              <h4 id="wings-directions-heading">Directions</h4>
+
+              <h5>Chicken Wings</h5>
+              <ol>
+                <li>Preheat the oven to 425°F.</li>
+                <li>Season the raw chicken wings with salt and black pepper.</li>
+                <li>Arrange the wings on a wire rack over a baking sheet.</li>
+                <li>Bake for 40–50 minutes, or until golden and crispy.</li>
+              </ol>
+
+              <h5>Creamy Buffalo Dipping Sauce</h5>
+              <ol>
+                <li>Melt the butter.</li>
+                <li>Add the melted butter to the sour cream and mix.</li>
+                <li>Mix in the Frank’s RedHot and a splash of apple cider vinegar.</li>
+                <li>Add the dried chopped onions, garlic powder, salt, and black pepper.</li>
+                <li>Mix the ingredients together.</li>
+              </ol>
+
+              <h5>Serving</h5>
+              <ol>
+                <li>Serve the crispy wings with the creamy Buffalo sauce on the side for dipping. Do not toss the wings in the sauce, as dipping preserves their crispy skin.</li>
+              </ol>
+            </section>
+          </div>
+        </article>
+
+        <article id="recipe-cheesecake" class="recipe-card">
+          <h3 class="recipe-title">Keto New York-Style Cheesecake</h3>
+          <p class="recipe-description">
+            A rich, dense, crustless New York-style cheesecake with a smooth, creamy texture, golden surface, and crusty outer edge.
+          </p>
+          <img
+            src="images/Cheesecake_plain_01.JPG"
+            alt="Baked crustless golden New York-style cheesecake in a clear glass pie dish on a wooden counter"
+            class="recipe-image"
+          >
+          <button
+            type="button"
+            id="show-cheesecake-btn"
+            class="show-recipe-btn"
+            aria-controls="cheesecake-details"
+          >
+            Show recipe
+          </button>
+
+          <div id="cheesecake-details" class="recipe-details">
+            <section class="recipe-ingredients" aria-labelledby="cheesecake-ingredients-heading">
+              <h4 id="cheesecake-ingredients-heading">Ingredients</h4>
+              <ul>
+                <li>16 oz (1 lb) full-fat cream cheese</li>
+                <li>3 large eggs</li>
+                <li>½ cup full-fat sour cream</li>
+                <li>2 tbsp melted butter, plus butter for greasing</li>
+                <li>2 tsp vanilla extract</li>
+                <li>2.5–3 g lime crystals</li>
+                <li>53 g pure allulose (optional)</li>
+                <li>Pinch of salt</li>
+              </ul>
+            </section>
+
+            <section class="recipe-timing" aria-labelledby="cheesecake-timing-heading">
+              <h4 id="cheesecake-timing-heading">Cooking Temperature and Time</h4>
+              <ul>
+                <li>Oven temperature: 300°F</li>
+                <li>Baking time: 1 hour 10 minutes</li>
+                <li>Baking method: Separate water dish on lower oven rack</li>
+                <li>Refrigeration: At least 4 hours, preferably overnight</li>
+              </ul>
+            </section>
+
+            <section class="recipe-directions" aria-labelledby="cheesecake-directions-heading">
+              <h4 id="cheesecake-directions-heading">Directions</h4>
+              <ol>
+                <li>Soften the cream cheese at room temperature for 30–60 minutes, or microwave briefly for 10–15 seconds. The cream cheese should be soft, not melted.</li>
+                <li>Bring the eggs to room temperature. If necessary, place them in warm water for 5–10 minutes.</li>
+                <li>Melt the butter.</li>
+                <li>Preheat the oven to 300°F with an oven-safe dish containing room-temperature water on the lower rack. Fill the water dish approximately ½ to ¾ full.</li>
+                <li>Using a hand mixer with flat beater attachments, beat the softened cream cheese on low speed until smooth.</li>
+                <li>If using allulose, add it to the cream cheese and mix until incorporated.</li>
+                <li>Add the melted butter and mix until smooth.</li>
+                <li>Add the eggs whole, one at a time, mixing on low speed just until each egg is incorporated. Do not pre-whisk the eggs or overmix the batter.</li>
+                <li>Add the sour cream, vanilla extract, lime crystals and salt. Mix on low speed until smooth and uniform. Scrape the sides of the mixing bowl as needed.</li>
+                <li>Generously butter a 10-inch (25 cm) oven-safe glass pie dish.</li>
+                <li>Pour the batter into the pie dish and gently tap the dish to help release trapped air bubbles.</li>
+                <li>Place the cheesecake on the middle oven rack, above the separate water dish.</li>
+                <li>Bake at 300°F for 1 hour 10 minutes. The edges should be set and the center should retain a slight, cohesive jiggle.</li>
+                <li>Allow the cheesecake to cool before refrigerating. Refrigerate within two hours of removing it from the oven.</li>
+                <li>Chill for at least 4 hours, preferably overnight, to achieve the desired firm, dense and creamy New York-style texture.</li>
+              </ol>
+            </section>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <h2 class="section-heading">About</h2>
+      <p class="about-copy">
+        I’m making it because of what I learned dealing with my own type 2 diabetes, and I want to share what worked for me, starting with the food I actually eat.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-text">GATER — Getting America To Eat Right</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

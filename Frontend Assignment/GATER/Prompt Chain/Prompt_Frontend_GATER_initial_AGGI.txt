@@ -1,0 +1,39 @@
+## Role
+Act as a front-end developer helping me practice beginner-level semantic HTML for my CICD course.
+
+## Context
+I’m building GATER MVP–V1 for Front-End Development Assignment 02. It is a single-page recipe site. This checkpoint is for HTML structure and content. Styling and JavaScript behavior will be separate steps after I verify the markup.
+
+## Task
+Create index.html with these sections in order:
+
+1. Header with the GATER site name and Home, Recipes, and About links that point to sections on the same page.
+2. Hero with a GATER heading, the mascot image, the exact intro below, and a “Say hello” button. Include a uniquely identified element for the future welcome message.
+3. Recipes section with three recipe cards. Each card needs a title, a short source-based description, its matching photo, and a “Show recipe” button. Give each card a uniquely identified recipe details area with ingredients, cooking temperature and time, and directions.
+4. About section with the exact copy below.
+5. A simple footer.
+
+## Constraints
+- Use semantic HTML, descriptive alt text, meaningful class names, and unique IDs. Use relative paths for the local images.
+- Link style.css and script.js. If either file is missing, create an empty file so the HTML can load cleanly. Leave styling and button behavior for later.
+- Keep the recipe details visible during this HTML checkpoint so I can compare them with the Markdown. Use lists for ingredients and ordered steps.
+- Use the main recipe from each Markdown file. Preserve quantities, units, and instructions. Include the wings dip and the Meatza spice mix and dipping sauce. Leave the Meatza combined oven-time estimate out and preserve the individual stage times. For cheesecake, describe its style and texture and omit the “Diabetic Friendly” label.
+- Use only the supplied content and images. Flag missing or unclear source information instead of filling it in. Leave source files untouched. Keep the scope to the sections above.
+
+## Copy and asset references
+Hero:
+GATER stands for Getting America To Eat Right, and it’s my project to help people move away from the Standard American Diet and improve their metabolic health with real food.
+
+About:
+I’m making it because of what I learned dealing with my own type 2 diabetes, and I want to share what worked for me, starting with the food I actually eat.
+
+- Mascot image — GATER_Mascot.PNG.jpeg
+- Meatzza.md — Meatza_peperoni_01.jpeg
+- Crispy Oven-Baked Wings with Creamy Buffalo Dip.md — Crispy_wings.png
+- Krustless  Cheesecake.md — Cheesecake_plain_01.JPG
+
+## Output format
+List the files created or changed, summarize the page structure, and report any missing assets or unclear recipe details.
+
+## Success criteria
+The page opens in Live Server. All three navigation links jump to the right section. The mascot and all three recipe photos load. The intro and About copy match the supplied wording. All three recipes are visible and can be checked against their source files. The buttons and their target elements are ready for the JavaScript step.
