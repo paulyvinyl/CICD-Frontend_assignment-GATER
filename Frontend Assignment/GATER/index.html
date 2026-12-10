@@ -27,9 +27,17 @@
         class="hero-mascot"
       >
       <p class="hero-intro">
-        GATER stands for Getting America To Eat Right, and it’s my project to help people move away from the Standard American Diet and improve their metabolic health with real food.
+        GATER stands for Getting America To Eat Right
       </p>
-      <button type="button" id="say-hello-btn" class="hero-button">Say hello</button>
+      <button
+        type="button"
+        id="say-hello-btn"
+        class="hero-button"
+        aria-controls="welcome-message"
+        aria-expanded="false"
+      >
+        What is GATER?
+      </button>
       <p id="welcome-message" class="welcome-message" aria-live="polite"></p>
     </section>
 
@@ -52,11 +60,12 @@
             id="show-meatza-btn"
             class="show-recipe-btn"
             aria-controls="meatza-details"
+            aria-expanded="false"
           >
             Show recipe
           </button>
 
-          <div id="meatza-details" class="recipe-details">
+          <div id="meatza-details" class="recipe-details" hidden>
             <section class="recipe-ingredients" aria-labelledby="meatza-ingredients-heading">
               <h4 id="meatza-ingredients-heading">Ingredients</h4>
 
@@ -169,11 +178,12 @@
             id="show-wings-btn"
             class="show-recipe-btn"
             aria-controls="wings-details"
+            aria-expanded="false"
           >
             Show recipe
           </button>
 
-          <div id="wings-details" class="recipe-details">
+          <div id="wings-details" class="recipe-details" hidden>
             <section class="recipe-ingredients" aria-labelledby="wings-ingredients-heading">
               <h4 id="wings-ingredients-heading">Ingredients</h4>
 
@@ -248,11 +258,12 @@
             id="show-cheesecake-btn"
             class="show-recipe-btn"
             aria-controls="cheesecake-details"
+            aria-expanded="false"
           >
             Show recipe
           </button>
 
-          <div id="cheesecake-details" class="recipe-details">
+          <div id="cheesecake-details" class="recipe-details" hidden>
             <section class="recipe-ingredients" aria-labelledby="cheesecake-ingredients-heading">
               <h4 id="cheesecake-ingredients-heading">Ingredients</h4>
               <ul>

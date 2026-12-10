@@ -1,1 +1,300 @@
+/* Base reset and typography */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: #202720;
+  background-color: #F7F4E8;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Visible keyboard focus styles */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #D99B38;
+  outline-offset: 3px;
+}
+
+/* Header and navigation */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  background-color: #2D5427;
+  color: #FFFFFF;
+  border-bottom: 4px solid #D99B38;
+}
+
+.site-name {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  display: inline-block;
+  padding: 0.4rem 0.75rem;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: #D99B38;
+  color: #202720;
+}
+
+/* Main page container */
+main {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+.section-heading {
+  margin: 0 0 1.25rem;
+  font-size: 1.75rem;
+  color: #2D5427;
+  border-bottom: 3px solid #D99B38;
+  padding-bottom: 0.35rem;
+}
+
+/* Hero section */
+.hero {
+  background-color: #FFFFFF;
+  border: 1px solid #DDD6C1;
+  border-top: 5px solid #D99B38;
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.hero-heading {
+  margin: 0 0 1rem;
+  font-size: 4.25rem;
+  color: #2D5427;
+  letter-spacing: 0.04em;
+}
+
+.hero-mascot {
+  width: 220px;
+  margin: 0 auto 1.25rem;
+  border-radius: 10px;
+}
+
+.hero-intro {
+  max-width: 65ch;
+  margin: 0 auto 1.5rem;
+  font-size: 1.05rem;
+}
+
+.welcome-message {
+  min-height: 1.5rem;
+  margin: 0.75rem auto 0;
+  font-weight: 600;
+  color: #2D5427;
+}
+
+/* Primary buttons */
+.hero-button,
+.show-recipe-btn {
+  display: inline-block;
+  padding: 0.7rem 1.3rem;
+  font: inherit;
+  font-weight: 600;
+  color: #FFFFFF;
+  background-color: #2D5427;
+  border: 2px solid #2D5427;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.hero-button:hover,
+.show-recipe-btn:hover {
+  background-color: #22411D;
+  border-color: #D99B38;
+  transform: translateY(-1px);
+}
+
+.hero-button:active,
+.show-recipe-btn:active {
+  transform: translateY(0);
+}
+
+/* Recipes Flexbox layout */
+.recipes-section {
+  margin-bottom: 2.5rem;
+}
+
+.recipes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.recipes-grid:has(.show-recipe-btn[aria-expanded="true"]) {
+  align-items: flex-start;
+}
+
+.recipe-card {
+  flex: 1 1 280px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: #FFFFFF;
+  border: 1px solid #DDD6C1;
+  border-top: 5px solid #D99B38;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.recipe-title {
+  margin: 0;
+  font-size: 1.35rem;
+  color: #2D5427;
+}
+
+.recipe-description {
+  margin: 0;
+}
+
+.recipe-image {
+  width: 100%;
+  margin-top: auto;
+  border-radius: 8px;
+  border: 1px solid #E6E0CE;
+}
+
+#recipe-cheesecake .recipe-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+}
+
+.show-recipe-btn {
+  align-self: flex-start;
+}
+
+/* Full recipe details */
+.recipe-details {
+  border-top: 2px solid #F7F4E8;
+  padding-top: 1rem;
+}
+
+.recipe-details section + section {
+  margin-top: 1.25rem;
+}
+
+.recipe-details h4 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  color: #2D5427;
+  border-left: 4px solid #D99B38;
+  padding-left: 0.5rem;
+}
+
+.recipe-details h5 {
+  margin: 0.9rem 0 0.35rem;
+  font-size: 0.98rem;
+  color: #202720;
+}
+
+.recipe-details p {
+  margin: 0 0 0.5rem;
+}
+
+.recipe-details ul,
+.recipe-details ol {
+  margin: 0;
+  padding-left: 1.35rem;
+}
+
+.recipe-details li + li {
+  margin-top: 0.45rem;
+}
+
+.recipe-details ol ol {
+  margin-top: 0.45rem;
+}
+
+/* About section */
+.about-section {
+  background-color: #FFFFFF;
+  border: 1px solid #DDD6C1;
+  border-left: 5px solid #D99B38;
+  border-radius: 12px;
+  padding: 1.75rem 1.5rem;
+}
+
+.about-copy {
+  max-width: 65ch;
+  margin: 0;
+}
+
+/* Footer */
+.site-footer {
+  margin-top: 2rem;
+  padding: 1.25rem 1.5rem;
+  background-color: #2D5427;
+  color: #FFFFFF;
+  text-align: center;
+  border-top: 4px solid #D99B38;
+}
+
+.footer-text {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Narrow screen adjustments */
+@media (max-width: 600px) {
+  .site-header {
+    padding: 1rem;
+  }
+
+  main {
+    padding: 1.25rem 0.9rem;
+  }
+
+  .hero,
+  .recipe-card,
+  .about-section {
+    padding: 1.25rem;
+  }
+}
